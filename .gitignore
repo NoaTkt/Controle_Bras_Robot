@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+env/
+.env
+*.egg-info/
+build/
+dist/
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Arduino
+build/
+*.hex
+*.elf
+*.bin
+
+# Temporary files
+*.log
